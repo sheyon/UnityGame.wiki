@@ -14,3 +14,8 @@ Welcome to my UnityGame wiki.
 **TODO**
 
 *Rail System
+>-Basic behaviors
+>-Switch behaviors
+>-Stop behavior
+
+*Crouching
