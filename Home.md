@@ -10,12 +10,12 @@ Welcome to my UnityGame wiki.
 *Fleeing  
 *Attracted  
 *Follow Leader  
+* Rail System  
+*Basic behaviors  
+*Stop behaviors  
+*Lock Movement behavior
 
 **TODO**
 
-* Rail System  
-*Basic behaviors  
-*Switch behaviors  
-*Stop behavior  
-
 * Crouching
+* Switches
