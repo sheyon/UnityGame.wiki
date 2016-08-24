@@ -12,7 +12,7 @@ Welcome to my UnityGame wiki.
 *Follow Leader  
 * Rail System  
 *Basic behaviors  
-*Stop behaviors  
+*Stop and loop behaviors  
 *Lock Movement behavior
 
 **TODO**
