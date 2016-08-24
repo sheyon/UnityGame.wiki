@@ -11,9 +11,9 @@ Welcome to my UnityGame wiki.
 *Attracted  
 *Follow Leader  
 * Rail System  
-*Basic behaviors  
+*Basic movement behaviors  
 *Stop and loop behaviors  
-*Lock Movement behavior
+*Lock player movement option
 
 **TODO**
 
