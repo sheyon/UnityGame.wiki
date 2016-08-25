@@ -14,8 +14,12 @@ Welcome to my UnityGame wiki.
 *Basic movement behaviors  
 *Stop and loop behaviors  
 *Lock player movement option
+* Crouching  
+*Jumping while crouched will cancel crouch  
+*Cannot run while crouched  
+*Crouched will slow you  
 
 **TODO**
 
-* Crouching
+*Smooth crouch
 * Switches
