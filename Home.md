@@ -21,5 +21,7 @@ Welcome to my UnityGame wiki.
 
 **TODO**
 
-*Smooth crouch
+*Smooth crouch  
+__OR__  
+*Completely redo movement with state machine  
 * Switches
